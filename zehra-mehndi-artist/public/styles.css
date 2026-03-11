@@ -355,6 +355,7 @@ section {
     display: flex;
     align-items: center;
     justify-content: center;
+    margin: 0 auto;
     font-size: 2rem;
     margin-bottom: 1.5rem;
 }
@@ -799,4 +800,14 @@ section {
     .contact-info-wrapper {
         padding: 1.5rem;
     }
+    .service-card {
+        text-align: center;
+    }
+    .footer .container {
+        text-align: center;
+    }
+}
+
+html, body {
+    overflow-x: hidden;
 }

@@ -4,7 +4,7 @@ const About = () => {
             <div className="container">
                 <div className="row align-items-center">
                     <div className="col-lg-6 mb-4 mb-lg-0">
-                        <div className="about-image-wrapper pt-5 pe-3">
+                        <div className="about-image-wrapper pt-5 pe-md-3">
                             <img
                                 src="/zehramehndiartist.jpeg"
                                 alt="Zehra Mehndi Artist"

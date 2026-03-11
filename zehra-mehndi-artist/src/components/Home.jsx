@@ -5,7 +5,7 @@ const Home = ({ scrollToSection }) => {
             <div className="container hero-content">
                 <div className="row align-items-center min-vh-100">
                     <div className="col-lg-8 mx-auto mt-5 text-center">
-                        <h1 className="hero-title animate-fade-in">
+                        <h1 className="hero-title mt-md-0 mt-3 mx-2 animate-fade-in">
                             Welcome to Zehra Mehndi Artist
                         </h1>
                         <p className="hero-subtitle animate-fade-in-delay">
